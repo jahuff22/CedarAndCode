@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Cedar and Code C and C evergreen logo</title>
+  <desc id="desc">A circular C and C monogram with a cedar evergreen shape in the center.</desc>
+  <rect width="160" height="160" rx="28" fill="#12362a"/>
+  <path
+    d="M66 43c-8-8-24-8-34 2-13 13-13 37 0 50 10 10 26 10 34 2"
+    fill="none"
+    stroke="#f7f8f5"
+    stroke-width="14"
+    stroke-linecap="round"
+  />
+  <path
+    d="M94 43c8-8 24-8 34 2 13 13 13 37 0 50-10 10-26 10-34 2"
+    fill="none"
+    stroke="#f7f8f5"
+    stroke-width="14"
+    stroke-linecap="round"
+  />
+  <path d="M80 26 49 78h17L44 113h25v20h22v-20h25L94 78h17L80 26Z" fill="#6f8453"/>
+  <path d="M80 43 61 77h12L58 101h16v20h12v-20h16L87 77h12L80 43Z" fill="#dfe9d4"/>
+  <path d="M80 44v78" stroke="#12362a" stroke-width="5" stroke-linecap="round"/>
+  <path d="M44 132h72" stroke="#b87938" stroke-width="8" stroke-linecap="round"/>
+</svg>
