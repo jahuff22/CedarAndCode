@@ -273,6 +273,7 @@ h3 {
 
 .section {
   padding: clamp(56px, 8vw, 112px) clamp(18px, 4vw, 56px);
+  scroll-margin-top: 76px;
 }
 
 .section-inner {
@@ -344,6 +345,29 @@ h3 {
   color: var(--muted);
 }
 
+.sample-work {
+  background: var(--forest);
+  color: var(--white);
+}
+
+.sample-work .split {
+  align-items: center;
+}
+
+.sample-work h2 {
+  font-size: 2.75rem;
+}
+
+.sample-work .button {
+  margin-top: 8px;
+}
+
+.sample-preview {
+  width: 100%;
+  height: auto;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
 .pricing-band {
   background: linear-gradient(180deg, #dfe8df 0%, #f7f8f5 100%);
 }
@@ -372,6 +396,8 @@ h3 {
 }
 
 .price-top span {
+  display: block;
+  margin-top: 12px;
   color: var(--muted);
   font-weight: 700;
 }
